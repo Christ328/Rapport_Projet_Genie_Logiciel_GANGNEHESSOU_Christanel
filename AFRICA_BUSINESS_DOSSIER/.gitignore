@@ -1,0 +1,10 @@
+﻿.env
+.env.*
+!.env.example
+*.sql.gz
+*.bak
+*.dump
+
+# Fichiers Word et éléments de travail temporaires.
+*.docx
+/work/
